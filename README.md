@@ -38,9 +38,11 @@ Alongside engineering, I'm developing **leadership, team coordination & project 
 ## 📊 GitHub Stats
 
 <div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Engineer-husnain&show_icons=true&count_private=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9&border_color=00d4aa&border_radius=10&ring_color=00d4aa" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Engineer-husnain&layout=compact&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&border_color=00d4aa&border_radius=10" />
+<img height="180em" src="./assets/github-stats.svg" alt="GitHub public repository statistics" />
+<img height="180em" src="./assets/top-languages.svg" alt="Most-used languages across public repositories" />
 </div>
+
+*Updated daily by GitHub Actions. Statistics include public, non-fork repositories.*
 
 ---
 
@@ -96,17 +98,11 @@ Alongside engineering, I'm developing **leadership, team coordination & project 
 ---
 
 ## 🚀 Featured Projects
-<!-- ============================================================
-  🛠️ TODO: Replace REPO_NAME_1 and REPO_NAME_2 with YOUR real repos!
-============================================================ -->
-<div align="center">
-<a href="https://github.com/Engineer-husnain/PCB-Projects-Portfolio">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Engineer-husnain&repo=PCB-Projects-Portfolio&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&icon_color=00d4aa&border_color=00d4aa&border_radius=10" />
-</a>
-<a href="https://github.com/Engineer-husnain/SkyTrace-Infrared-Sky-Explorer">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Engineer-husnain&repo=SkyTrace-Infrared-Sky-Explorer&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9&icon_color=00d4aa&border_color=00d4aa&border_radius=10" />
-</a>
-</div>
+
+| Project | Description |
+| --- | --- |
+| [PCB Projects Portfolio](https://github.com/Engineer-husnain/PCB-Projects-Portfolio) | Hardware engineering portfolio with PCB designs, schematics, and board layouts. |
+| [SkyTrace Infrared Sky Explorer](https://github.com/Engineer-husnain/SkyTrace-Infrared-Sky-Explorer) | Explore the SPHEREx infrared sky archive with scientific provenance. |
 
 ---
 

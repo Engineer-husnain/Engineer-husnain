@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="180" viewBox="0 0 495 180" role="img" aria-label="GitHub Public Stats">
+  <rect x="1" y="1" width="493" height="178" rx="10" fill="#0d1117" stroke="#00d4aa" stroke-width="2"/>
+  <text x="24" y="34" fill="#00d4aa" font-family="Arial, sans-serif" font-size="18" font-weight="700">GitHub Public Stats</text>
+  <text x="26" y="80" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="13">Public repositories</text>
+  <text x="26" y="107" fill="#00d4aa" font-family="Arial, sans-serif" font-size="22" font-weight="700">4</text>
+  <text x="261" y="80" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="13">Stars</text>
+  <text x="261" y="107" fill="#00d4aa" font-family="Arial, sans-serif" font-size="22" font-weight="700">0</text>
+  <text x="26" y="142" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="13">Forks</text>
+  <text x="26" y="169" fill="#00d4aa" font-family="Arial, sans-serif" font-size="22" font-weight="700">0</text>
+  <text x="261" y="142" fill="#c9d1d9" font-family="Arial, sans-serif" font-size="13">Followers</text>
+  <text x="261" y="169" fill="#00d4aa" font-family="Arial, sans-serif" font-size="22" font-weight="700">1</text>
+</svg>
